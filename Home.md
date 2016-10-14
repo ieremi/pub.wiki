@@ -1,2 +1,4 @@
 Welcome to the pub wiki!
-[MapLine](mapline.herokuapp.com)
+[MapLine](https://mapline.herokuapp.com)
+
+[link][mapline]
