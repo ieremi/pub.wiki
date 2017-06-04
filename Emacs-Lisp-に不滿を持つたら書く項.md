@@ -57,3 +57,7 @@ Shell, Ruby, PHP 等では `'` と `"` はともに文字列 literal を表す�
 # make-marker
 
 marker を生成するのに專用の函數がある． Ruby ではどんな class でも class に對して `new` を呼べばその class の instance を生成できる．こちらの方が好きだ．
+
+# symbol-value, intern
+
+機能は對稱なのに名が對稱ではない．

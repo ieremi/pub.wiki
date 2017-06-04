@@ -4,6 +4,9 @@ LINE-の不便な點の項では， messaging application である LINE の不�
 
 # 單數の device でしか使用できない．
 
+具體的に言へば，私は smartphone と tablet を所有してゐるが， smartphone でしか LINE を使へない． Tablet に LINE を install することはできるが， smartphone とは異なる account を使ふことになる．このせゐで， tablet を使つて作業してゐるとき，たまに smartphone を見て通知がないか確める必要がある． Tablet の作業に集中することを妨げられ，煩はしい．
+
+
 # 側副路がない．
 
 Facebook Messenger で message を受信すると， mail で通知される．もし Facebook Messenger から log out してゐても，これで受信に氣づく．對して， LINE ではかうした側副路が用意されてゐない．
@@ -21,3 +24,9 @@ Facebook Messenger では，本名と screen name をそれぞれ別に登錄で
 # Chrome 系以外の browser から使へない．
 
 Chrome 用の extension は用意されてゐるが， Firefox 用のものはない． Web application としても用意されてゐない．
+
+# 自動で logout 處理が動く．
+
+Chrome 用 extension は，しばらく使はないと自動で logout 處理が動く．再度使ふときに login の必要があり，手間である．
+
+# 畫像が壞れることがある．
