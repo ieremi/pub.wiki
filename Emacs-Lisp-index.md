@@ -31,6 +31,8 @@ Emacs Lisp index
 ## region
 
 - fn: region-to-string
+- fn: region-beginning
+- fn: region-end
 
 ## buffer
 
