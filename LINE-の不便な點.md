@@ -30,3 +30,15 @@ Chrome 用の extension は用意されてゐるが， Firefox 用のものは�
 Chrome 用 extension は，しばらく使はないと自動で logout 處理が動く．再度使ふときに login の必要があり，手間である．
 
 # 畫像が壞れることがある．
+
+2013 - 2014 年ころ， Android の LINE では畫像が壞れることがあつた．ただし，現在 ( 82181 ) はこの現象は自分の device では見ることがない．
+
+# Copy and paste の使ひ勝手が惡い．
+
+## Android, 7.13.0
+
+Message のうち必要な部分だけを copy することができない． Message 1 通をまるまる copy することになる．
+
+## Chrome, Mac
+
+Message を triple click すると message 1 通全體が選擇される．この狀態で copy すると，送信時刻と「既讀」の文字列まで copy される．
