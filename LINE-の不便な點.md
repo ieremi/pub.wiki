@@ -42,3 +42,11 @@ Message のうち必要な部分だけを copy することができない． Me
 ## Chrome, Mac
 
 Message を triple click すると message 1 通全體が選擇される．この狀態で copy すると，送信時刻と「既讀」の文字列まで copy される．
+
+# subscriber identity module によつて年齡確認ができない．
+
+私の使つてゐる IIJmio では年齡確認ができない．
+
+# 年齡確認しないと id 檢索ができない．
+
+檢索することもされることもできない．
